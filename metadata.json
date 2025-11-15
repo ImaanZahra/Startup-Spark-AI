@@ -1,0 +1,5 @@
+{
+  "name": "Startup Spark",
+  "description": "An application that uses Gemini to generate unique, problem-solving startup ideas to inspire entrepreneurs.",
+  "requestFramePermissions": []
+}
